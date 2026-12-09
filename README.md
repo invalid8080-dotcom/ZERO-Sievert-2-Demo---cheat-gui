@@ -2,14 +2,6 @@
 
 An unofficial Windows utility for the solo ZERO Sievert 2 demo. This folder contains the GUI source, the executable launcher, and the build script.
 
-<img width="699" height="1002" alt="powershell_ZLOIsBtb8m" src="https://github.com/user-attachments/assets/8c21c03d-3127-4fea-9df3-df53b450a480" />
-
-<img width="697" height="970" alt="powershell_eC6kkakBBb" src="https://github.com/user-attachments/assets/359fe613-69dc-48f0-be25-47bf545a91cc" />
-
-# ZS2 Cheat GUI
-
-Unofficial Windows utility for the solo **ZERO Sievert 2** demo.
-
 ## Features
 
 - **Health / Survival Stats** — direct value changer
@@ -25,6 +17,9 @@ Unofficial Windows utility for the solo **ZERO Sievert 2** demo.
 
 - Windows
 - ZERO Sievert 2 Demo (solo, not co-op)
+
+<img width="699" height="1002" alt="powershell_ZLOIsBtb8m" src="https://github.com/user-attachments/assets/8c21c03d-3127-4fea-9df3-df53b450a480" />
+
 
 ## Usage
 
